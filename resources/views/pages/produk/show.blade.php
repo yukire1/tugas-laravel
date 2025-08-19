@@ -3,17 +3,17 @@
 @section('konten')
 <h1>dafutar puroduk kami</h1>
 <hr>
-<a href="/product/tambah" type="button" class="btn btn-primary mb-4">tambah data</a>
+<a href="/produk/create" type="button" class="btn btn-primary mb-4">tambah data</a>
 <div class="card">
     <div class="card-header">
         Produk Kami
 
         <div class="alert alert-primary">
-            <b>{{ $data_toko['nama_toko'] }}</b>
+            <b>nama toko :</b> {{$data_toko['nama_toko']}}
             <br>
-            {{ $data_toko['alamat'] }}
+            <b>alamat :</b> {{$data_toko['alamat']}}
             <br>
-            {{ $data_toko['telepon'] }}
+            
         </div>
 </div>
   <div class="card-body">
@@ -27,15 +27,17 @@
     </tr>
   </thead>
   <tbody>
+    @foreach ($data_produk as $item)
     <tr>
-      <th scope="row">1</th>
-      <td>laptopu</td>
-      <td>100</td>
-      <td>1</td>
+      <th scope="row">{{$loop->iteration}}</th>
+      <td>{{$item->nama_produk}}</td>
+      <td>{{$item->harga}}</td>
+      <td>{{$item->stok}}</td>
     </tr>
     <button type="button" class="btn btn-success">EDIT</button>
 <button type="button" class="btn btn-danger">HAPUS</button>
-
+@endforeach
+    </tr>
   </tbody>
 </table>
   </div>

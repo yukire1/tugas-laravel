@@ -16,7 +16,7 @@
           <a class="nav-link" href="/contact">kontak</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="/product">serpis</a>
+          <a class="nav-link" href="/produk">serpis</a>
         </li>
         <li class="nav-item">
           <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
