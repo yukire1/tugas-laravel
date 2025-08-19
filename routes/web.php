@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\Produk; 
 
 Route::get('/', function () {
     return view('pages.beranda');
@@ -13,9 +14,7 @@ Route::get('/about', function () {
         'alamat'=> 'indonesia',
     ]);
 });
-Route::get('/about/{id}', function ($id) {
-    return view('pages.detail', [
-        'nomor' => $id,
-    ]);
-});
+
 Route::view('/contact','pages.contact');
+Route::get('/product', [produk::class, 'index']);
+Route::get('/product/tambah', [produk::class, 'tambahproduk']);

@@ -1,11 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
-</head>
-<body>
-    <h1>this is my bini DOCTYPE</h1>
-</body>
-</html>
+@extends('layouts.master')
+
+@section('konten')
+<h1>selamat datang di contact</h1>
+@endsection
